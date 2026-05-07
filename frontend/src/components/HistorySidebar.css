@@ -1,0 +1,193 @@
+/* ─── History Sidebar ─────────────────────────────────────────── */
+.history-sidebar {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: fit-content;
+  max-height: calc(100vh - 120px);
+  position: sticky;
+  top: var(--space-lg);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-bottom: 1px solid var(--border-secondary);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-header-icon {
+  color: var(--accent-primary-light);
+  font-size: 0.9rem;
+}
+
+.sidebar-title {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.sidebar-count {
+  padding: 2px 8px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-xl);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+}
+
+.sidebar-content {
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Loading */
+.sidebar-loading {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.loading-skeleton {
+  height: 60px;
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--bg-card-hover) 50%, var(--bg-tertiary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+.loading-skeleton.short {
+  height: 40px;
+  width: 70%;
+}
+
+/* Empty State */
+.sidebar-empty {
+  padding: var(--space-2xl) var(--space-md);
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 2rem;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-md);
+}
+
+.empty-text {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xs);
+}
+
+.empty-subtext {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+/* Session List */
+.session-list {
+  list-style: none;
+  padding: var(--space-sm);
+}
+
+.session-item {
+  position: relative;
+  animation: fadeIn 0.3s ease-out forwards;
+  opacity: 0;
+}
+
+.session-item + .session-item {
+  margin-top: 4px;
+}
+
+.session-btn {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition-fast);
+  font-family: var(--font-sans);
+}
+
+.session-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-primary);
+}
+
+.session-top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: 4px;
+}
+
+.session-lang-icon {
+  font-size: 0.85rem;
+}
+
+.session-error-type {
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--accent-danger);
+  padding: 1px 6px;
+  background: rgba(225, 112, 85, 0.1);
+  border-radius: var(--radius-sm);
+}
+
+.session-error-msg {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.session-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.65rem;
+  color: var(--text-tertiary);
+}
+
+.meta-icon {
+  font-size: 0.55rem;
+}
+
+/* Delete Button */
+.session-delete {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 4px;
+  background: transparent;
+  border: none;
+  color: var(--text-tertiary);
+  font-size: 0.65rem;
+  cursor: pointer;
+  opacity: 0;
+  transition: all var(--transition-fast);
+  border-radius: var(--radius-sm);
+}
+
+.session-item:hover .session-delete {
+  opacity: 1;
+}
+
+.session-delete:hover {
+  color: var(--accent-danger);
+  background: rgba(225, 112, 85, 0.1);
+}
