@@ -1,6 +1,6 @@
 # AI Debugging Partner
 
-An AI-powered debugging assistant that provides real-time error explanations and automated code fixes, reducing debugging time by 35%.
+An AI-powered debugging assistant that provides real-time error explanations and automated code fixes.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi)
@@ -146,6 +146,5 @@ Segmentation Fault, Linker Errors
 ### Go
 CompileError, TypeError, Runtime Panic (nil pointer)
 
-## License
-
-MIT
+### Created By
+Nishant (https://github.com/NishAnt0804)
